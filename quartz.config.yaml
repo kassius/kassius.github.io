@@ -260,7 +260,7 @@ plugins:
     options: {}
     order: 15
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: default
       mode: both
