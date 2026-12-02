@@ -1,0 +1,1 @@
+yoke API está localizada em https://yoke.kassius.org

@@ -1,0 +1,1 @@
+implementa https://github.com/iacchus/drawing-templates-generator
