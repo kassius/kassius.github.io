@@ -264,7 +264,7 @@ plugins:
     options:
       theme: default
       mode: both
-      themeFonts: false
+      themeFonts: true
     order: 10
 layout:
   groups:
