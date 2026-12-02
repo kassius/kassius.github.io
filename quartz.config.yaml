@@ -260,11 +260,11 @@ plugins:
     options: {}
     order: 15
   - source: "@quartz-themes/core"
-    enabled: false
+    enabled: true
     options:
       theme: default
       mode: both
-      themeFonts: true
+      themeFonts: false
     order: 10
 layout:
   groups:
