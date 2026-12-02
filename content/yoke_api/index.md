@@ -1,4 +1,7 @@
 yoke API está localizada em https://yoke.kassius.org
+### como usar
+
+*soon...*
 
 ## interfaces
 
@@ -10,13 +13,13 @@ yoke API está localizada em https://yoke.kassius.org
 
 ## endpoints
 
-| endpoint                                                                  | what                                                                  |
-| ------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| [`/box`](/yoke_api/box)                                                   | Coloca o texto dentro de uma caixa                                    |
-| [`/cowsay`](/yoke_api/cowsay)                                             | Coloca texto na `cowsay`                                              |
-| [`/dhammapada`](/yoke_api/dhammapada)                                     | Mostra o Dhammapada que é sorteado quatro vezes ao dia para meditação |
-| [`/display-dhammapada`](/yoke_api/display-dhammapada)                     | Mostra um verso do Dhammapada, que pode ser um escolhido ou aleatório |
-| [**/drawing-templates-generator**](/yoke_api/drawing-templates-generator) | Cria páginas com templates para arte digital ou impressa              |
-| [`/fortune`](/yoke_api/fortune)                                           | Mosta uma fortune aleatória                                           |
-| [`/specific`](/yoke_api/specific)                                         | Mostra a fortune da inicialização do servidor                         |
+| endpoint                                                              | what                                                                             |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| [/box](/yoke_api/box)                                                 | Coloca o texto dentro de uma caixa                                               |
+| [/cowsay](/yoke_api/cowsay)                                           | Coloca texto na `cowsay`                                                         |
+| [/dhammapada](/yoke_api/dhammapada)                                   | Mostra o Dhammapada que é sorteado quatro vezes ao dia para meditação e comunhão |
+| [/display-dhammapada](/yoke_api/display-dhammapada)                   | Mostra um verso do Dhammapada, que pode ser um escolhido ou aleatório            |
+| [/drawing-templates-generator](/yoke_api/drawing-templates-generator) | Cria páginas com templates para arte digital ou impressa                         |
+| [/fortune](/yoke_api/fortune)                                         | Mosta uma *fortune* aleatória                                                    |
+| [/specific](/yoke_api/specific)                                       | Mostra a *fortune* da inicialização do servidor                                  |
 
