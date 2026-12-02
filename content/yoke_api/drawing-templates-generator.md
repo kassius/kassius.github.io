@@ -33,7 +33,7 @@ GET https://yoke.kassius.org/drawing-templates-generator
 
 #### usando `curl`
 
-```console title="usando `curl`"
+```shellsession title="linux shell"
 curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/drawing-templates-generator
 ```
 
