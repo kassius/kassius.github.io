@@ -247,12 +247,6 @@
       "commit": "286ddac3633b22c5780721349da244af68355df6",
       "installedAt": "2026-12-02T01:10:15.363Z"
     },
-    "tui": {
-      "source": "github:quartz-community/tui",
-      "resolved": "https://github.com/quartz-community/tui.git",
-      "commit": "485847b3a1801b8005cd5fedd7b59f571199801d",
-      "installedAt": "2026-12-02T01:10:17.220Z"
-    },
     "unlisted-pages": {
       "source": "github:quartz-community/unlisted-pages",
       "resolved": "https://github.com/quartz-community/unlisted-pages.git",

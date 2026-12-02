@@ -247,10 +247,6 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
-  - source: github:quartz-community/tui
-    enabled: true
-    options: {}
-    order: 50
   - source: github:ingeniumstudio/quartz-plugin-dhammapada
     enabled: true
     options:
