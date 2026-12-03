@@ -1,12 +1,12 @@
 implementa https://github.com/iacchus/drawing-templates-generator
 
-### endpoint
+## endpoint
 
 ```http
 GET https://yoke.kassius.org/drawing-templates-generator
 ```
 
-### parâmetros
+## parâmetros
 
 | atributo             | tipo  | padrão                                      | descrição                                                                                                                                                                              |
 | -------------------- | ----- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,12 +28,15 @@ GET https://yoke.kassius.org/drawing-templates-generator
 | **dont_center**      | bool  | false                                       | se `true`, não centraliza o conteúdo (as formas desenhadas) verticalmente, isto é, distribuindo a margem superior e inferior igualmente                                                |
 | **number_of_dots**   | int   | 6                                           | para o modo `dots`, o número de pontos desenhado aleatoriamente                                                                                                                        |
 | **json_output**      | bool  | false                                       | sem uso na API. na linha de comando, mostra a metadata da imagem gerada como `JSON`                                                                                                    |
-### exemplos
 
-#### usando o `curl`
-```shellsession title="linux shell"
+## exemplos
+
+### usando o `curl`
+
+```sh title="shella linux"
 curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/drawing-templates-generator
 ```
 
-#### usando python
+### usando python
+
 *sooon..*
