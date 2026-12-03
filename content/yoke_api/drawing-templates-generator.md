@@ -43,3 +43,9 @@ curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" ht
 ### usando python
 
 *sooon..*
+
+## try it live
+
+[![Run in Hoppscotch](https://hopp.sh/badge.svg)](https://hopp.sh/r/WNatqLAS9QUb)
+
+<iframe src="https://hopp.sh/e/WNatqLAS9QUb" title="Hoppscotch Embed" style="width: 100%; height: 1024px; border-radius: 4px; border: 1px solid rgba(0, 0, 0, 0.1);"></iframe>
