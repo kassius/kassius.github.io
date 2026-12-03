@@ -7,10 +7,10 @@ GET https://yoke.kassius.org/dhammapada
 ```
 ### parâmetros
 
-| atributo      | tipo | padrão | descrição                                                                             |
-| ------------- | ---- | ------ | ------------------------------------------------------------------------------------- |
-| **format**    | str  | txt    | formato de saída, "txt" para `plain/text` (texto) ou "png" para `image/png`, (imagem) |
-| **show_time** | bool | true   | se mostrar o tempo que o verso foi escolhido aleatoriamente                           |
+| atributo      | tipo | padrão | descrição                                                                            |
+| ------------- | ---- | ------ | ------------------------------------------------------------------------------------ |
+| **format**    | str  | txt    | formato de saída, "txt" para `plain/text` (texto) ou "png" para `image/png` (imagem) |
+| **show_time** | bool | true   | se mostrar o tempo que o verso foi escolhido aleatoriamente                          |
 ### exemplos
 
 #### usando o `curl`
