@@ -7,10 +7,15 @@ yoke API está localizada em https://yoke.kassius.org
 para aprender como montar uma URL com a endpoint mais os parâmetros, veja [[como-montar-urls]]
 
 
-navegadores (Chrome, Firefox)
-[httpie](https://httpie.io/app)
-curl
-wget
+* navegadores (Chrome, Firefox) colocando o request GET direto na barra de endereço do navegador
+* [HTTPie for Web](https://httpie.io/app) (works on browser) funciona no navegador
+* [HTTPie CLI](https://httpie.io/docs/cli/main-features) (command line interface)
+* curl
+  use com 
+	```sh
+	curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/drawing-templates-generator
+    ```
+* wget
 
 ## interfaces
 
