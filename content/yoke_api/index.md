@@ -9,7 +9,7 @@ yoke API está localizada em https://yoke.kassius.org
 * https://yoke.kassius.org/schema/redoc
 * https://yoke.kassius.org/schema/scalar
 * https://yoke.kassius.org/schema/elements
-* https://yoke.kassius.org/schema/swagger
+* https://yoke.kassius.org/schema/swagger (🦊 **recomedndado**)
 
 ## endpoints
 
