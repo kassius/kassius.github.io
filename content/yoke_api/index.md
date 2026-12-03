@@ -2,6 +2,7 @@
  > Esse texto ainda está em construção.
  
 yoke API está localizada em https://yoke.kassius.org
+
 ## como usar
 
 para aprender como montar uma URL com a endpoint mais os parâmetros, veja [[como-montar-urls]]
@@ -16,6 +17,10 @@ para aprender como montar uma URL com a endpoint mais os parâmetros, veja [[com
 	curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/drawing-templates-generator
     ```
 * wget
+
+### via web browser
+
+Para usar em navegaores como Chrome ou Firefox, basta acessar a API colocando na barra de endereço
 
 ## interfaces
 
