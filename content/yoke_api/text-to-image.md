@@ -23,5 +23,5 @@ GET https://yoke.kassius.org/text-to-image
 ### usando com o `curl`
 
 ```sh title="linux shell"
-curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/drawing-templates-generator
+curl --remote-header-name --remote-name --write-out "%{filename_effective}\n" https://yoke.kassius.org/text-to-image?hey+ya
 ```

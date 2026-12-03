@@ -17,7 +17,7 @@ GET https://yoke.kassius.org/cowsay
 ### usando o `curl`
 
 ```sh
-curl --silent https://yoke.kassius.org/cowsay
+curl --silent https://yoke.kassius.org/cowsay?hey+ya
 ```
 
 ```shellsession title="output"
