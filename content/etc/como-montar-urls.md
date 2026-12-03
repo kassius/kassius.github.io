@@ -1,5 +1,5 @@
 > [!info] AI TRIGGER WARNING 🥸 
-> O texto a seguir foi gerado por inteligência artificial — Google Antigravity/Gemini — e será apenas editado por mim
+> O texto a seguir foi gerado por inteligência artificial — Google Antigravity/Gemini — e deverá conter edições minhas 
 # Como montar uma URL para acessar a API
 
 Não é necessário conhecimento prévio de programação para utilizar a **Yoke API**. Os recursos da API podem ser acessados diretamente pela barra de endereços de qualquer navegador (como Chrome, Firefox etc), bastando montar a **URL** corretamente.

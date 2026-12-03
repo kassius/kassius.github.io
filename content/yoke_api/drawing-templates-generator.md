@@ -3,7 +3,10 @@ implementa https://github.com/iacchus/drawing-templates-generator
 ## endpoint
 
 ```http
-GET https://yoke.kassius.org/drawing-templates-generator
+GET
+```
+```
+https://yoke.kassius.org/drawing-templates-generator
 ```
 
 ## parâmetros
