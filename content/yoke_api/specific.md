@@ -12,3 +12,4 @@ GET https://yoke.kassius.org/specific
 
 ## parâmetros
 
+`/specific` não possui parâmetros
