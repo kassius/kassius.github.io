@@ -27,3 +27,7 @@ curl --silent 'https://yoke.kassius.org/text=hey+you'
 │ hey you │
 └─────────┘
 ```
+
+## try live
+
+<iframe src="https://hopp.sh/e/R7mr0Wrng6Si" title="Hoppscotch Embed" style="width: 100%; height: 512px; border-radius: 4px; border: 1px solid rgba(0, 0, 0, 0.1);"></iframe>
