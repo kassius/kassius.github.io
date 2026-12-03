@@ -37,7 +37,7 @@ para montar a lista de parâmetros você junta todos eles e
 
 Exemplo
 
-> **?**parametro1=valor1**&**parametro2=outrovalor**\&**parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao
+> `**?**parametro1=valor1**&**parametro2=outrovalor**\&**parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao`
 
 que no final das contas é equivalente a
 
@@ -46,11 +46,12 @@ que no final das contas é equivalente a
 | parametro1           | valor1                                                |
 | parametro2           | outrovalor                                            |
 | parametro_com_espaco | espacos devem ser substituidos pelo simbolo de adicao |
+
 os **valores** que são substituidos por **+** são recebidos como espaços.
 
 então no endereço se junta essas duas partes da API para fazer a chamada (`GET`), por exemplo:
 
-https://yoke.kassius.org/meu_endpoint?parametro1=valor1&parametro2=outrovalor&parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao
+`https://yoke.kassius.org/meu_endpoint?parametro1=valor1&parametro2=outrovalor&parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao`
 
 nesse **exemplo** teríamos
 
@@ -58,5 +59,5 @@ nesse **exemplo** teríamos
 | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
 | **https://yoke.kassius.org**                                                                                              | endereço da API                     |
 | **/meu_endpoint**                                                                                                         | URI da *endpoint*                   |
-| **?parametro1=valor1\&parametro2=outrovalor\&parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao** | Lista de atributos com seus valores |
+| `?parametro1=valor1\&parametro2=outrovalor\&parametro_com_espaço=espacos+devem+ser+substituidos+pelo+simbolo+de+adicao` | Lista de atributos com seus valores |
 
