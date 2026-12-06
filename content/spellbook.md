@@ -1,3 +1,9 @@
+## Get device name
+
+```sh
+evtest
+```
+
 ## Get key code for `ydotool`
 
 1. Command to get the key's name
