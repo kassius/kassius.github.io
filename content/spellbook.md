@@ -1,4 +1,16 @@
-## Get device name
+## Execute command when file changes
+
+```sh
+echo ".config/my/file.scss" | entr killall -SIGUSR2 myprogram
+```
+
+when using ';', '&&' &c. Must be only one argument.
+
+```sh
+echo ".config/my/file.scss" | entr "killall -SIGUSR2 myprogram; killall -SIGUSR1 myprogram;"
+```
+
+## Get input device name
 
 ```sh
 evtest
